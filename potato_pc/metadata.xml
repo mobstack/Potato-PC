@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<metadata>
+    <name>Potato PC</name>
+    <directory>potato_pc</directory>
+    <id>3862599428</id>
+    <description>[h1]Potato PC[/h1]
+Makes the game lighter for slow computers, without making it look empty. It works by itself, there is nothing to set up.
+
+[h2]What it changes[/h2]
+[list]
+[*][b]Fog, overlays and light rays:[/b] off. Room colours stay.
+[*][b]Gibs, sparks, dust, embers, rain and tiny bugs:[/b] fewer, not gone.
+[*][b]Rubble on the floor:[/b] has a limit. The oldest pieces go first, a few at a time.
+[*][b]When the game gets slow:[/b] small effects are cut more by themselves, and come back when it runs well again.
+[/list]
+
+[h2]What it never touches[/h2]
+Blood, enemies, shots, creep, explosions, pickups and anything that can hurt you.
+
+[h2]Settings (optional, needs Mod Config Menu)[/h2]
+[list]
+[*][b]Level:[/b] Light, Balanced (normal) or Potato (fewest effects).
+[*][b]Help when slow:[/b] on or off.
+[*][b]Show FPS:[/b] 60 is perfect.
+[*][b]Lower picture quality:[/b] try this for stutter in fullscreen, then restart the game. It changes a real game option, so turn it off before you remove the mod.
+[/list]
+
+[h2]Good to know[/h2]
+[list]
+[*]How much it helps depends on your computer. Big, messy fights should gain the most.
+[*]To get the fog back, disable the mod and restart the game.
+[*]May not work together with other mods that change fog or overlays.
+[/list]
+
+Something looks wrong? Leave a comment.
+
+For Repentance and Repentance+.</description>
+    <version>1.1</version>
+    <visibility>Public</visibility>
+    <tag id="Lua"/>
+    <tag id="Tweaks"/>
+</metadata>
